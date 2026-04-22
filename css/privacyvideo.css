@@ -1,0 +1,119 @@
+@charset "utf-8";
+
+/* 공통요소 */
+* {
+    box-sizing: border-box;
+}
+
+section+section {
+    padding: 100px 0
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'GounBatang';
+    background: #f6f9fc;
+    color: #444;
+    line-height: 1.8;
+}
+
+/* /////////////////header///////////////// */
+
+header {
+    width: 100%;
+    background: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.329);
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header-inner .inner {
+    display: flex;
+}
+
+.header-inner img {
+    width: 70px;
+    height: 70px;
+}
+
+.logo {
+    font-family: 'GMarketSans';
+    font-size: 24px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #f89747, #6fbbf8, #c0fa91);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-top: 18px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #444;
+    transition: 0.3s;
+}
+
+
+.menu .eduvideo {
+    color: #6b92f7af;
+}
+
+.menu a:hover {
+    color: #6b92f7af;
+}
+
+
+/* /////////////////section01///////////////// */
+#section01 {
+    margin-top: 230px;
+    margin-bottom: 100px;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    cursor: url(../img/blur2.png) 16 16, pointer;
+}
+
+#section01 video {
+    width: 900px;
+    max-width: 85%;
+    border-radius: 16px;
+}
+
+
+/* footer */
+footer {
+    margin-top: auto;
+    box-shadow: 10px 4px 10px rgba(0, 0, 0, 0.514);
+}
+
+footer .inner {
+    padding: 30px 0;
+    text-align: center;
+}

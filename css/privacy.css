@@ -1,0 +1,196 @@
+@charset "utf-8";
+
+/* 공통요소 */
+* {
+    box-sizing: border-box;
+}
+
+section+section {
+    padding: 100px 0
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'GounBatang';
+    background: #f6f9fc;
+    color: #444;
+    line-height: 1.8;
+}
+
+/* /////////////////header///////////////// */
+
+header {
+    width: 100%;
+    background: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.329);
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header-inner .inner {
+    display: flex;
+}
+
+.header-inner img {
+    width: 70px;
+    height: 70px;
+}
+
+.logo {
+    font-family: 'GMarketSans';
+    font-size: 24px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #f89747, #6fbbf8, #c0fa91);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-top: 18px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #444;
+    transition: 0.3s;
+}
+
+.menu .edu {
+    color: #6b92f7af;
+}
+
+.menu a:hover {
+    color: #6b92f7af;
+}
+
+
+
+/* /////////////////section01///////////////// */
+
+#section01 {
+    cursor: url(../img/blur2.png) 16 16, pointer;
+    background: #ffffff;
+    padding: 60px 0 60px;
+}
+
+.education {
+    display: flex;
+    flex-direction: column;
+}
+
+.edu-box {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    margin: 120px auto;
+    width: 1200px;
+    padding: 70px 90px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(95, 94, 94, 0.08);
+    text-align: center;
+}
+
+.edu-box:nth-child(1) {
+    background: #FFF4D6;
+}
+
+.edu-box:nth-child(2) {
+    background: #E8F3FF;
+}
+
+.edu-box:nth-child(3) {
+    background: #dffaf1;
+}
+
+.edu-box strong {
+    color: #fc5d48da;
+}
+
+.edu-box h2 {
+    font-size: 36px;
+    color: #2c4a7a;
+    margin-bottom: 35px;
+}
+
+.edu-box p {
+    font-size: 21px;
+    line-height: 1.9;
+    color: #444;
+    max-width: 700px;
+    word-wrap: break-word;
+}
+
+.edu-box ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.edu-box li {
+    font-size: 20px;
+    line-height: 2;
+    margin: 18px 0;
+}
+
+.edu-box .orange {
+    position: absolute;
+    top: 0; left: -40px;
+    width: 360px;
+    height: 300px;
+    transform: rotate(12deg);
+}
+
+.edu-box .blue {
+    position: absolute;
+    top: 350px; right: -50px;
+    width: 340px;
+    height: 300px;
+    transform: rotate(3deg);
+}
+
+.edu-box .green {
+    position: absolute;
+    top: 30px; left: 40px;
+    width: 220px;
+    height: 200px;
+    transform: scaleX(-1) rotate(350deg);
+}
+
+
+/* footer */
+footer {
+    box-shadow: 10px 4px 10px rgba(0, 0, 0, 0.514);
+}
+
+footer .inner {
+    padding: 30px 0;
+    text-align: center;
+}
